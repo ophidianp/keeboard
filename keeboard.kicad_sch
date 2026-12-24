@@ -1069,7 +1069,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LED:SK6812MINI"
+		(symbol "LED:SK6812MINI-E"
 			(pin_names
 				(offset 0.254)
 			)
@@ -1089,7 +1089,7 @@
 					(justify right bottom)
 				)
 			)
-			(property "Value" "SK6812MINI"
+			(property "Value" "SK6812MINI-E"
 				(at 1.27 -5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1100,7 +1100,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+			(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 				(at 1.27 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1112,7 +1112,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 				(at 2.54 -9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1135,7 +1135,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "RGB LED NeoPixel Mini addressable"
+			(property "ki_keywords" "RGB LED NeoPixel addressable"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1146,7 +1146,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*SK6812MINI*PLCC*3.5x3.5mm*P1.75mm*"
+			(property "ki_fp_filters" "LED?SK6812MINI?E?3.2x2.8mm?P1.5mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1157,7 +1157,7 @@
 					)
 				)
 			)
-			(symbol "SK6812MINI_0_0"
+			(symbol "SK6812MINI-E_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -1167,7 +1167,7 @@
 					)
 				)
 			)
-			(symbol "SK6812MINI_0_1"
+			(symbol "SK6812MINI-E_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -1264,25 +1264,7 @@
 					)
 				)
 			)
-			(symbol "SK6812MINI_1_1"
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "DOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
+			(symbol "SK6812MINI-E_1_1"
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -1293,7 +1275,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1311,7 +1293,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1323,6 +1305,24 @@
 					(at 0 7.62 270)
 					(length 2.54)
 					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -13601,7 +13601,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 153.67 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -13632,7 +13632,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 154.94 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -13644,7 +13644,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 156.21 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -14189,7 +14189,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 104.14 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -14220,7 +14220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -14232,7 +14232,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 106.68 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -15470,7 +15470,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 203.2 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -15501,7 +15501,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 204.47 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15513,7 +15513,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 205.74 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -15898,7 +15898,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 86.36 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -15929,7 +15929,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 87.63 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -15941,7 +15941,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 88.9 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -16750,7 +16750,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 185.42 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -16781,7 +16781,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 186.69 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -16793,7 +16793,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 187.96 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -16838,7 +16838,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 269.24 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -16869,7 +16869,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 270.51 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16881,7 +16881,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 271.78 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -17006,7 +17006,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 285.75 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -17037,7 +17037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 287.02 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -17049,7 +17049,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 288.29 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -17198,7 +17198,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 168.91 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -17229,7 +17229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 170.18 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -17241,7 +17241,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 171.45 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -17286,7 +17286,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 269.24 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -17319,7 +17319,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 270.51 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -17331,7 +17331,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 271.78 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -17376,7 +17376,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 203.2 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -17407,7 +17407,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 204.47 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -17419,7 +17419,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 205.74 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -17912,7 +17912,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 54.61 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -17943,7 +17943,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 55.88 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17955,7 +17955,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 57.15 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -18474,7 +18474,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 119.38 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -18505,7 +18505,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 120.65 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -18517,7 +18517,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 121.92 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -18640,7 +18640,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 87.63 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -18671,7 +18671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -18683,7 +18683,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 90.17 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -18728,7 +18728,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 219.71 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -18759,7 +18759,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 220.98 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -18771,7 +18771,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 222.25 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -18972,7 +18972,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 102.87 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -19003,7 +19003,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 104.14 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -19015,7 +19015,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 105.41 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -19220,7 +19220,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 102.87 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -19251,7 +19251,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 104.14 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -19263,7 +19263,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 105.41 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -19308,7 +19308,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 54.61 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -19339,7 +19339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 55.88 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -19351,7 +19351,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 57.15 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -19870,7 +19870,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 104.14 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -19901,7 +19901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 105.41 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -19913,7 +19913,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 106.68 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -20460,7 +20460,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 86.36 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -20491,7 +20491,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 87.63 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -20503,7 +20503,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 88.9 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -20548,7 +20548,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 186.69 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -20579,7 +20579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 187.96 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -20591,7 +20591,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 189.23 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -21030,7 +21030,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 252.73 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -21061,7 +21061,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 254 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -21073,7 +21073,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 255.27 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -21940,7 +21940,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 219.71 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -21971,7 +21971,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 220.98 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -21983,7 +21983,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 222.25 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -22028,7 +22028,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 53.34 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -22059,7 +22059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 54.61 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -22071,7 +22071,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 55.88 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -23120,7 +23120,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 251.46 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -23151,7 +23151,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 252.73 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -23163,7 +23163,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 254 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -23208,7 +23208,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 137.16 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -23239,7 +23239,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 138.43 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -23251,7 +23251,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 139.7 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -23456,7 +23456,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 153.67 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -23487,7 +23487,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 154.94 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -23499,7 +23499,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 156.21 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -23703,7 +23703,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 267.97 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -23734,7 +23734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 269.24 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -23746,7 +23746,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 270.51 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -23871,7 +23871,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 137.16 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -23902,7 +23902,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 138.43 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -23914,7 +23914,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 139.7 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -23959,7 +23959,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 120.65 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -23990,7 +23990,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 121.92 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -24002,7 +24002,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 123.19 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -24304,7 +24304,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 252.73 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -24335,7 +24335,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 254 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -24347,7 +24347,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 255.27 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -24732,7 +24732,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 104.14 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -24763,7 +24763,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 105.41 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -24775,7 +24775,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 106.68 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -25950,7 +25950,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 252.73 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -25981,7 +25981,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 254 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -25993,7 +25993,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 255.27 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -26222,7 +26222,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 236.22 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -26253,7 +26253,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 237.49 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -26265,7 +26265,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 238.76 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -26834,7 +26834,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 236.22 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -26865,7 +26865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 237.49 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -26877,7 +26877,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 238.76 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -27342,7 +27342,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 236.22 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -27373,7 +27373,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 237.49 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -27385,7 +27385,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 238.76 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -27794,7 +27794,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 251.46 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -27827,7 +27827,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 252.73 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -27839,7 +27839,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 254 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -27960,7 +27960,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 168.91 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -27991,7 +27991,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 170.18 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -28003,7 +28003,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 171.45 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -28048,7 +28048,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 201.93 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -28079,7 +28079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 203.2 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -28091,7 +28091,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 204.47 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -29500,7 +29500,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 285.75 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -29531,7 +29531,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 287.02 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -29543,7 +29543,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 288.29 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -29664,7 +29664,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 135.89 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -29695,7 +29695,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 137.16 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -29707,7 +29707,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 138.43 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -30565,7 +30565,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 218.44 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -30596,7 +30596,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 219.71 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -30608,7 +30608,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 220.98 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -30731,7 +30731,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 269.24 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -30762,7 +30762,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 270.51 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -30774,7 +30774,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 271.78 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -30977,7 +30977,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 54.61 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -31008,7 +31008,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 55.88 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -31020,7 +31020,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 57.15 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -31407,7 +31407,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 119.38 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -31438,7 +31438,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 120.65 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -31450,7 +31450,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 121.92 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -31495,7 +31495,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 252.73 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -31526,7 +31526,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 254 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -31538,7 +31538,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 255.27 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -31663,7 +31663,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 87.63 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -31694,7 +31694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 88.9 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -31706,7 +31706,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 90.17 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -31989,7 +31989,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 185.42 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -32020,7 +32020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 186.69 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -32032,7 +32032,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 187.96 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -32897,7 +32897,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 69.85 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -32928,7 +32928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 71.12 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -32940,7 +32940,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 72.39 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -33089,7 +33089,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 234.95 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -33120,7 +33120,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 236.22 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -33132,7 +33132,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 237.49 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -33177,7 +33177,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 170.18 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -33208,7 +33208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 171.45 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -33220,7 +33220,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 172.72 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -33897,7 +33897,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 71.12 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -33928,7 +33928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 72.39 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -33940,7 +33940,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 73.66 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -34063,7 +34063,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 71.12 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -34094,7 +34094,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 72.39 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -34106,7 +34106,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 73.66 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -34755,7 +34755,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 71.12 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -34786,7 +34786,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 72.39 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -34798,7 +34798,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 73.66 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -36155,7 +36155,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 153.67 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -36186,7 +36186,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 154.94 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -36198,7 +36198,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 156.21 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -36399,7 +36399,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 186.69 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -36430,7 +36430,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 187.96 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -36442,7 +36442,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 189.23 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -38481,7 +38481,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 203.2 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -38512,7 +38512,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 204.47 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -38524,7 +38524,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 205.74 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -38569,7 +38569,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 53.34 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -38600,7 +38600,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 54.61 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -38612,7 +38612,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 55.88 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -38657,7 +38657,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 170.18 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -38688,7 +38688,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 171.45 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -38700,7 +38700,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 172.72 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -38745,7 +38745,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 186.69 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -38776,7 +38776,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 187.96 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -38788,7 +38788,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 189.23 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -38991,7 +38991,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 69.85 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -39022,7 +39022,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 71.12 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -39034,7 +39034,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 72.39 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -40894,7 +40894,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 137.16 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -40925,7 +40925,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 138.43 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -40937,7 +40937,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 139.7 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -41404,7 +41404,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 87.63 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -41435,7 +41435,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 88.9 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -41447,7 +41447,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 90.17 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -41990,7 +41990,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 218.44 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -42021,7 +42021,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 219.71 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -42033,7 +42033,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 220.98 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -42734,7 +42734,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 203.2 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -42765,7 +42765,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 204.47 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -42777,7 +42777,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 205.74 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -42822,7 +42822,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 135.89 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -42853,7 +42853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 137.16 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -42865,7 +42865,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 138.43 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -43594,7 +43594,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 170.18 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -43625,7 +43625,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 171.45 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -43637,7 +43637,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 172.72 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -43762,7 +43762,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 152.4 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -43793,7 +43793,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 153.67 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -43805,7 +43805,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 154.94 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -43954,7 +43954,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 54.61 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -43985,7 +43985,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 55.88 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -43997,7 +43997,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 57.15 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -44042,7 +44042,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 87.63 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -44073,7 +44073,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 88.9 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -44085,7 +44085,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 90.17 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -44130,7 +44130,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 104.14 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -44161,7 +44161,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 105.41 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -44173,7 +44173,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 106.68 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -44854,7 +44854,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 269.24 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -44885,7 +44885,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 270.51 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -44897,7 +44897,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 271.78 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -45100,7 +45100,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 120.65 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -45131,7 +45131,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 121.92 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -45143,7 +45143,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 123.19 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -46004,7 +46004,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 153.67 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -46035,7 +46035,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 154.94 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -46047,7 +46047,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 156.21 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -46274,7 +46274,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 236.22 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -46305,7 +46305,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 237.49 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -46317,7 +46317,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 238.76 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -46986,7 +46986,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 219.71 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -47017,7 +47017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 220.98 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -47029,7 +47029,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 222.25 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -47658,7 +47658,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 152.4 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -47689,7 +47689,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 153.67 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -47701,7 +47701,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 154.94 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -47826,7 +47826,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 234.95 298.45 0)
 		(unit 1)
 		(body_style 1)
@@ -47857,7 +47857,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 236.22 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -47869,7 +47869,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 237.49 307.975 0)
 			(hide yes)
 			(show_name no)
@@ -48070,7 +48070,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 186.69 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -48101,7 +48101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 187.96 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -48113,7 +48113,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 189.23 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -48236,7 +48236,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 170.18 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -48267,7 +48267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 171.45 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -48279,7 +48279,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 172.72 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -48484,7 +48484,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 201.93 326.39 0)
 		(unit 1)
 		(body_style 1)
@@ -48515,7 +48515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 203.2 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -48527,7 +48527,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 204.47 335.915 0)
 			(hide yes)
 			(show_name no)
@@ -48886,7 +48886,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 120.65 214.63 0)
 		(unit 1)
 		(body_style 1)
@@ -48917,7 +48917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 121.92 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -48929,7 +48929,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 123.19 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -48974,7 +48974,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 120.65 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -49005,7 +49005,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 121.92 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -49017,7 +49017,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 123.19 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -49534,7 +49534,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 219.71 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -49565,7 +49565,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 220.98 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -49577,7 +49577,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 222.25 194.945 0)
 			(hide yes)
 			(show_name no)
@@ -50736,7 +50736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 71.12 270.51 0)
 		(unit 1)
 		(body_style 1)
@@ -50767,7 +50767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 72.39 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -50779,7 +50779,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 73.66 280.035 0)
 			(hide yes)
 			(show_name no)
@@ -51320,7 +51320,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 285.75 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -51351,7 +51351,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 287.02 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -51363,7 +51363,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 288.29 252.095 0)
 			(hide yes)
 			(show_name no)
@@ -51668,7 +51668,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:SK6812MINI")
+		(lib_id "LED:SK6812MINI-E")
 		(at 137.16 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -51699,7 +51699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 138.43 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -51711,7 +51711,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
 			(at 139.7 194.945 0)
 			(hide yes)
 			(show_name no)
